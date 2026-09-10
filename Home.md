@@ -1,4 +1,4 @@
-# [Teams](Teams)
+## Teams
 ***
 |   S.no|   Name|
 |---|---|
