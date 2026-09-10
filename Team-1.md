@@ -6,3 +6,13 @@
 
 
 
+```mermaid
+stateDiagram
+    direction LR
+    [*] --> CIWorkflow
+
+    CIWorkflow--> CDWorkflow
+```
+
+
+
